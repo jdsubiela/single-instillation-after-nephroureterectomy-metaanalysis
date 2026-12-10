@@ -1,0 +1,80 @@
+{
+  "O'Brien 2011": {
+    "arms": {
+      "instillation": {
+        "n": 120,
+        "events": 21,
+        "events_reported": 21,
+        "max_abs_diff_vs_digitized": 0.004450036497806953
+      },
+      "control": {
+        "n": 119,
+        "events": 32,
+        "events_reported": 32,
+        "max_abs_diff_vs_digitized": 0.004885584750060956
+      }
+    },
+    "hr_reconstructed": 0.5790576640606264,
+    "ci_reconstructed": [
+      0.33384346207015103,
+      1.004386236076388
+    ],
+    "hr_published": 0.58,
+    "ci_published": [
+      0.34,
+      1.0
+    ]
+  },
+  "Ito 2013": {
+    "arms": {
+      "instillation": {
+        "n": 36,
+        "events": 6,
+        "events_reported": null,
+        "max_abs_diff_vs_digitized": 0.012085714285714477
+      },
+      "control": {
+        "n": 36,
+        "events": 16,
+        "events_reported": null,
+        "max_abs_diff_vs_digitized": 0.030047595259869275
+      }
+    },
+    "hr_reconstructed": 0.3384637708044199,
+    "ci_reconstructed": [
+      0.13223731546147555,
+      0.8663040666499376
+    ],
+    "hr_published": 0.35,
+    "ci_published": [
+      0.14,
+      0.91
+    ]
+  },
+  "Suzuki 2025": {
+    "arms": {
+      "instillation": {
+        "n": 42,
+        "events": 13,
+        "events_reported": null,
+        "max_abs_diff_vs_digitized": 0.013195365853658436
+      },
+      "control": {
+        "n": 38,
+        "events": 21,
+        "events_reported": null,
+        "max_abs_diff_vs_digitized": 0.018359999999999987
+      }
+    },
+    "hr_reconstructed": 0.5009405099140821,
+    "ci_reconstructed": [
+      0.25076041119261017,
+      1.0007217378513202
+    ],
+    "hr_published": 0.5,
+    "ci_published": [
+      0.25,
+      0.99
+    ]
+  }
+}
